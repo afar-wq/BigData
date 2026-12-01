@@ -1,6 +1,6 @@
 # 📊 Étude Comparative : Comptage de Mots (*WordCount*) — Du Séquentiel au Big Data
 
-**Auteur :** FAR Adam (5A Info FISE)  
+**Auteur :** FAR Adam Info FISE 5A 
 **Date :** 13/10/2026  
 
 ---
